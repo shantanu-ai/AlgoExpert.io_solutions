@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.14)
+project(AlgoExpert_io)
+
+set(CMAKE_CXX_STANDARD 14)
+
+add_executable(AlgoExpert_io main.cpp LinkedList/Node.cpp LinkedList/Node.h LinkedList/LinkedListOperations/LinkListActions.cpp LinkedList/LinkedListOperations/LinkListActions.h LinkedList/LinkedListTest/LinkedListTest.cpp LinkedList/LinkedListTest/LinkedListTest.h)
