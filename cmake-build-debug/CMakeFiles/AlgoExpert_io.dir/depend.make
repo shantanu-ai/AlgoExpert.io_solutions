@@ -13,8 +13,5 @@ CMakeFiles/AlgoExpert_io.dir/LinkedList/LinkedListTest/LinkedListTest.cpp.o: ../
 CMakeFiles/AlgoExpert_io.dir/LinkedList/Node.cpp.o: ../LinkedList/Node.cpp
 CMakeFiles/AlgoExpert_io.dir/LinkedList/Node.cpp.o: ../LinkedList/Node.h
 
-CMakeFiles/AlgoExpert_io.dir/main.cpp.o: ../LinkedList/LinkedListOperations/LinkListActions.h
-CMakeFiles/AlgoExpert_io.dir/main.cpp.o: ../LinkedList/LinkedListTest/LinkedListTest.h
-CMakeFiles/AlgoExpert_io.dir/main.cpp.o: ../LinkedList/Node.h
 CMakeFiles/AlgoExpert_io.dir/main.cpp.o: ../main.cpp
 
