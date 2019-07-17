@@ -24,13 +24,19 @@ public:
 
     bool containsNode(Node<T> *node);
 
-    void remove(Node<T> *node);
+    void remove(Node<T> *node, int is_deallocate = 1);
 
     void removeNodesWithValue(T value);
 
     void insertBefore(Node<T> *node, Node<T> *nodeToInsert);
 
     void insertAfter(Node<T> *node, Node<T> *nodeToInsert);
+
+    void setHead(Node<T> *node);
+
+    void setTail(Node<T> *node);
+
+    void insertAtAnyPos(int position, Node<T> *nodeToInsert);
 
     Node<T> *getHead();
 
@@ -44,6 +50,7 @@ private:
 
     void doInsertBefore(Node<T> *node, Node<T> *nodeToInsert);
     void doInsertAfter(Node<T> *node, Node<T> *nodeToInsert);
+    int existingNodeToInsertPos(Node<T> *node);
 };
 
 // #include "LinkListActions.cpp"

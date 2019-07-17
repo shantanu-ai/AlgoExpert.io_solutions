@@ -38,17 +38,20 @@ void LinkedListTest<T>::linkedInTest() {
 
     std::cout << std::endl;
     std::cout << std::endl;
-    int value = 14;
-    std::cout << "Is " << value << " exists in the list? " << std::boolalpha
-              << linkListActions->containsNodeWithValue(value);
+    //   int value = 14;
+//    std::cout << "Is " << value << " exists in the list? " << std::boolalpha
+//              << linkListActions->containsNodeWithValue(value);
     std::cout << std::endl;
     std::cout << std::endl;
 
     // delete using node
     // deleteNode(linkListActions);
     // deleteNodeUsingValue(linkListActions);
-    insertBefore(linkListActions);
-    //insertAfter(linkListActions);
+    // insertBefore(linkListActions);
+    // insertAfter(linkListActions);
+    // setHead(linkListActions);
+    // setTail(linkListActions);
+    insertAtAnyPos(linkListActions);
 }
 
 template<typename T>
@@ -186,6 +189,85 @@ void LinkedListTest<T>::insertAfter(LinkListActions<T> *linkListActions) {
     std::cout << std::endl;
     std::cout << std::endl;
     std::cout << "Printing the list after insertAfter(): -------------" << std::endl << std::endl;
+    linkListActions->printList();
+    std::cout << std::endl;
+    std::cout << std::endl;
+    std::cout << "Size of List: " << linkListActions->getSize() << std::endl;
+}
+
+template<typename T>
+void LinkedListTest<T>::setHead(LinkListActions<T> *linkListActions) {
+    std::cout << "---------------->> setHead <<----------------------      " << std::endl;
+    Node<int> *node = linkListActions->getHead()->next; // 2 is existing
+    // Node<int> *node = linkListActions->getHead();
+    // Node<int> *node = new Node<int>(10);
+
+
+    // Node<int> *node = linkListActions->getHead();
+    std::cout << "Node to set head       address: "
+              << node
+              << "           value: "
+              << node->getData() << std::endl;
+    linkListActions->setHead(node);
+    std::cout << std::endl;
+    std::cout << std::endl;
+    std::cout << "Printing the list after setHead(): -------------" << std::endl << std::endl;
+    linkListActions->printList();
+    std::cout << std::endl;
+    std::cout << std::endl;
+    std::cout << "Size of List: " << linkListActions->getSize() << std::endl;
+
+}
+
+template<typename T>
+
+void LinkedListTest<T>::setTail(LinkListActions<T> *linkListActions) {
+    std::cout << "---------------->> setTail <<----------------------      " << std::endl;
+    Node<int> *node = linkListActions->getHead()->next; // 2 is existing
+    // Node<int> *node = linkListActions->getHead();
+    // Node<int> *node = new Node<int>(10);
+
+
+    // Node<int> *node = linkListActions->getHead();
+    std::cout << "Node to set Tail       address: "
+              << node
+              << "           value: "
+              << node->getData() << std::endl;
+    linkListActions->setTail(node);
+    std::cout << std::endl;
+    std::cout << std::endl;
+    std::cout << "Printing the list after setTail(): -------------" << std::endl << std::endl;
+    linkListActions->printList();
+    std::cout << std::endl;
+    std::cout << std::endl;
+    std::cout << "Size of List: " << linkListActions->getSize() << std::endl;
+}
+
+template<typename T>
+void LinkedListTest<T>::insertAtAnyPos(LinkListActions<T> *linkListActions) {
+    std::cout << "---------------->> insertAtAnyPos <<----------------------      " << std::endl;
+    // int position = 5;
+    // int position = 1;
+    int position = 4;
+    // Node<int> *node = linkListActions->getHead()->next->next; // 2 is existing
+    // Node<int> *node = linkListActions->getTail();
+    // Node<int> *node = linkListActions->getHead();
+    Node<int> *node = new Node<int>(10);
+
+
+//    int position = 4;
+//    Node<int> *node = linkListActions->getHead()->next->next;
+    std::cout << "Node to Insert       address: "
+              << node
+              << "           value: "
+              << node->getData() << std::endl;
+    std::cout << "Position: "
+              << position
+              << std::endl;
+    linkListActions->insertAtAnyPos(position, node);
+    std::cout << std::endl;
+    std::cout << std::endl;
+    std::cout << "Printing the list after insertAtAnyPos(): -------------" << std::endl << std::endl;
     linkListActions->printList();
     std::cout << std::endl;
     std::cout << std::endl;

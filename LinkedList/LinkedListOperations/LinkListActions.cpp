@@ -117,7 +117,7 @@ bool LinkListActions<T>::containsNode(Node<T> *node) {
 }
 
 template<typename T>
-void LinkListActions<T>::remove(Node<T> *node) {
+void LinkListActions<T>::remove(Node<T> *node, int is_deallocate) {
     if (head == node && head->next) {
         head = head->next;
     } else if (tail == node && tail->prev) {
@@ -129,7 +129,8 @@ void LinkListActions<T>::remove(Node<T> *node) {
     }
     node->prev = NULL;
     node->next = NULL;
-    delete node;
+    if (is_deallocate == 1)
+        delete node;
 }
 
 template<typename T>
@@ -174,9 +175,9 @@ template<typename T>
 void LinkListActions<T>::doInsertBefore(Node<T> *node, Node<T> *nodeToInsert) {
     nodeToInsert->prev = node->prev;
     nodeToInsert->next = node;
-    if(node->prev) {
+    if (node->prev) {
         node->prev->next = nodeToInsert;
-    } else{
+    } else {
         head = nodeToInsert;
     }
     node->prev = nodeToInsert;
@@ -186,12 +187,85 @@ template<typename T>
 void LinkListActions<T>::doInsertAfter(Node<T> *node, Node<T> *nodeToInsert) {
     nodeToInsert->prev = node;
     nodeToInsert->next = node->next;
-    if(node->next) {
+    if (node->next) {
         node->next->prev = nodeToInsert;
-    } else{
+    } else {
         tail = nodeToInsert;
     }
     node->next = nodeToInsert;
+}
+
+template<typename T>
+void LinkListActions<T>::setHead(Node<T> *node) {
+    if (head == node)
+        return;
+
+    insertBefore(head, node);
+}
+
+template<typename T>
+void LinkListActions<T>::setTail(Node<T> *node) {
+    if (tail == node)
+        return;
+
+    insertAfter(tail, node);
+}
+
+template<typename T>
+void LinkListActions<T>::insertAtAnyPos(int position, Node<T> *nodeToInsert) {
+    if (position > getSize()) {
+        std::cout << "Position to insert can be greater than the size of the list." << std::endl;
+        return;
+    }
+    if (position == 1) {
+        setHead(nodeToInsert);
+        return;
+    }
+    int temp_node_pos = 1;
+    bool contains_node = containsNode(nodeToInsert);
+
+    Node<T> *temp = head;
+    for (temp_node_pos; temp_node_pos < (position - 1); temp_node_pos++) {
+        temp = temp->next;
+    }
+
+    if (contains_node && temp != nodeToInsert) {
+        //remove(nodeToInsert);
+        int existing_node_io_insertPos = existingNodeToInsertPos(nodeToInsert);
+        if (temp_node_pos > existing_node_io_insertPos) {
+            if (head == nodeToInsert) {
+                Node<T> *temp_head = head->next;
+                temp_head->prev = NULL;
+                insertAfter(temp->next, nodeToInsert);
+                head = temp_head;
+            } else {
+                insertAfter(temp->next, nodeToInsert);
+            }
+        } else if (temp_node_pos < existing_node_io_insertPos) {
+            insertAfter(temp, nodeToInsert);
+        }
+    } else if (contains_node && temp == nodeToInsert) {
+        insertAfter(temp->next, temp);
+
+    } else {
+        nodeToInsert->next = temp->next;
+        nodeToInsert->prev = temp;
+        temp->next = nodeToInsert;
+    }
+}
+
+template<typename T>
+int LinkListActions<T>::existingNodeToInsertPos(Node<T> *node) {
+    int pos = 0;
+    Node<T> *temp = head;
+    while (temp) {
+        pos++;
+        if (temp == node) {
+            break;
+        }
+        temp = temp->next;
+    }
+    return pos;
 }
 
 

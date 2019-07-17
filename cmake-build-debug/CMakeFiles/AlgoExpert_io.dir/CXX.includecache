@@ -6,11 +6,27 @@
 
 #IncludeRegexTransform: 
 
-/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/main.cpp
-iostream
--
-string
--
+/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/LinkedList/LinkedListOperations/LinkListActions.h
+../Node.h
+/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/LinkedList/Node.h
+
+/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/LinkedList/LinkedListTest/LinkedListTest.cpp
 stddef.h
 -
+iostream
+-
+LinkedListTest.h
+/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/LinkedList/LinkedListTest/LinkedListTest.h
+../Node.h
+/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/LinkedList/Node.h
+../LinkedListOperations/LinkListActions.h
+/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/LinkedList/LinkedListOperations/LinkListActions.h
+
+/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/LinkedList/LinkedListTest/LinkedListTest.h
+../Node.h
+/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/LinkedList/Node.h
+../LinkedListOperations/LinkListActions.h
+/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/LinkedList/LinkedListOperations/LinkListActions.h
+
+/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/LinkedList/Node.h
 

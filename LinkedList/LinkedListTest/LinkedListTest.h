@@ -23,6 +23,12 @@ private:
     void insertBefore(LinkListActions<T> *linkListActions);
 
     void insertAfter(LinkListActions<T> *linkListActions);
+
+    void setHead(LinkListActions<T> *linkListActions);
+
+    void setTail(LinkListActions<T> *linkListActions);
+
+    void insertAtAnyPos(LinkListActions<T> *linkListActions);
 };
 
 
