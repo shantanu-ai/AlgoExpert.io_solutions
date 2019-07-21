@@ -123,6 +123,87 @@ AlgoExpert_io/fast:
 	$(MAKE) -f CMakeFiles/AlgoExpert_io.dir/build.make CMakeFiles/AlgoExpert_io.dir/build
 .PHONY : AlgoExpert_io/fast
 
+BST/BSTApi/BSTApi.o: BST/BSTApi/BSTApi.cpp.o
+
+.PHONY : BST/BSTApi/BSTApi.o
+
+# target to build an object file
+BST/BSTApi/BSTApi.cpp.o:
+	$(MAKE) -f CMakeFiles/AlgoExpert_io.dir/build.make CMakeFiles/AlgoExpert_io.dir/BST/BSTApi/BSTApi.cpp.o
+.PHONY : BST/BSTApi/BSTApi.cpp.o
+
+BST/BSTApi/BSTApi.i: BST/BSTApi/BSTApi.cpp.i
+
+.PHONY : BST/BSTApi/BSTApi.i
+
+# target to preprocess a source file
+BST/BSTApi/BSTApi.cpp.i:
+	$(MAKE) -f CMakeFiles/AlgoExpert_io.dir/build.make CMakeFiles/AlgoExpert_io.dir/BST/BSTApi/BSTApi.cpp.i
+.PHONY : BST/BSTApi/BSTApi.cpp.i
+
+BST/BSTApi/BSTApi.s: BST/BSTApi/BSTApi.cpp.s
+
+.PHONY : BST/BSTApi/BSTApi.s
+
+# target to generate assembly for a file
+BST/BSTApi/BSTApi.cpp.s:
+	$(MAKE) -f CMakeFiles/AlgoExpert_io.dir/build.make CMakeFiles/AlgoExpert_io.dir/BST/BSTApi/BSTApi.cpp.s
+.PHONY : BST/BSTApi/BSTApi.cpp.s
+
+BST/BSTNode.o: BST/BSTNode.cpp.o
+
+.PHONY : BST/BSTNode.o
+
+# target to build an object file
+BST/BSTNode.cpp.o:
+	$(MAKE) -f CMakeFiles/AlgoExpert_io.dir/build.make CMakeFiles/AlgoExpert_io.dir/BST/BSTNode.cpp.o
+.PHONY : BST/BSTNode.cpp.o
+
+BST/BSTNode.i: BST/BSTNode.cpp.i
+
+.PHONY : BST/BSTNode.i
+
+# target to preprocess a source file
+BST/BSTNode.cpp.i:
+	$(MAKE) -f CMakeFiles/AlgoExpert_io.dir/build.make CMakeFiles/AlgoExpert_io.dir/BST/BSTNode.cpp.i
+.PHONY : BST/BSTNode.cpp.i
+
+BST/BSTNode.s: BST/BSTNode.cpp.s
+
+.PHONY : BST/BSTNode.s
+
+# target to generate assembly for a file
+BST/BSTNode.cpp.s:
+	$(MAKE) -f CMakeFiles/AlgoExpert_io.dir/build.make CMakeFiles/AlgoExpert_io.dir/BST/BSTNode.cpp.s
+.PHONY : BST/BSTNode.cpp.s
+
+BST/BSTTest/BSTTest.o: BST/BSTTest/BSTTest.cpp.o
+
+.PHONY : BST/BSTTest/BSTTest.o
+
+# target to build an object file
+BST/BSTTest/BSTTest.cpp.o:
+	$(MAKE) -f CMakeFiles/AlgoExpert_io.dir/build.make CMakeFiles/AlgoExpert_io.dir/BST/BSTTest/BSTTest.cpp.o
+.PHONY : BST/BSTTest/BSTTest.cpp.o
+
+BST/BSTTest/BSTTest.i: BST/BSTTest/BSTTest.cpp.i
+
+.PHONY : BST/BSTTest/BSTTest.i
+
+# target to preprocess a source file
+BST/BSTTest/BSTTest.cpp.i:
+	$(MAKE) -f CMakeFiles/AlgoExpert_io.dir/build.make CMakeFiles/AlgoExpert_io.dir/BST/BSTTest/BSTTest.cpp.i
+.PHONY : BST/BSTTest/BSTTest.cpp.i
+
+BST/BSTTest/BSTTest.s: BST/BSTTest/BSTTest.cpp.s
+
+.PHONY : BST/BSTTest/BSTTest.s
+
+# target to generate assembly for a file
+BST/BSTTest/BSTTest.cpp.s:
+	$(MAKE) -f CMakeFiles/AlgoExpert_io.dir/build.make CMakeFiles/AlgoExpert_io.dir/BST/BSTTest/BSTTest.cpp.s
+.PHONY : BST/BSTTest/BSTTest.cpp.s
+
 LinkedList/LinkedListOperations/LinkListActions.o: LinkedList/LinkedListOperations/LinkListActions.cpp.o
 
 .PHONY : LinkedList/LinkedListOperations/LinkListActions.o
@@ -240,6 +321,15 @@ help:
 	@echo "... rebuild_cache"
 	@echo "... edit_cache"
 	@echo "... AlgoExpert_io"
+	@echo "... BST/BSTApi/BSTApi.o"
+	@echo "... BST/BSTApi/BSTApi.i"
+	@echo "... BST/BSTApi/BSTApi.s"
+	@echo "... BST/BSTNode.o"
+	@echo "... BST/BSTNode.i"
+	@echo "... BST/BSTNode.s"
+	@echo "... BST/BSTTest/BSTTest.o"
+	@echo "... BST/BSTTest/BSTTest.i"
+	@echo "... BST/BSTTest/BSTTest.s"
 	@echo "... LinkedList/LinkedListOperations/LinkListActions.o"
 	@echo "... LinkedList/LinkedListOperations/LinkListActions.i"
 	@echo "... LinkedList/LinkedListOperations/LinkListActions.s"

@@ -3,4 +3,4 @@ project(AlgoExpert_io)
 
 set(CMAKE_CXX_STANDARD 14)
 
-add_executable(AlgoExpert_io main.cpp LinkedList/Node.cpp LinkedList/Node.h LinkedList/LinkedListOperations/LinkListActions.cpp LinkedList/LinkedListOperations/LinkListActions.h LinkedList/LinkedListTest/LinkedListTest.cpp LinkedList/LinkedListTest/LinkedListTest.h)
+add_executable(AlgoExpert_io main.cpp LinkedList/Node.cpp LinkedList/Node.h LinkedList/LinkedListOperations/LinkListActions.cpp LinkedList/LinkedListOperations/LinkListActions.h LinkedList/LinkedListTest/LinkedListTest.cpp LinkedList/LinkedListTest/LinkedListTest.h BST/BSTNode.cpp BST/BSTNode.h BST/BSTApi/BSTApi.cpp BST/BSTApi/BSTApi.h BST/BSTTest/BSTTest.cpp BST/BSTTest/BSTTest.h)

@@ -78,6 +78,24 @@
 				</MakeCommands>
 			</Target>
 		</Build>
+		<Unit filename="/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/BST/BSTApi/BSTApi.cpp">
+			<Option target="AlgoExpert_io"/>
+		</Unit>
+		<Unit filename="/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/BST/BSTApi/BSTApi.h">
+			<Option target="AlgoExpert_io"/>
+		</Unit>
+		<Unit filename="/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/BST/BSTNode.cpp">
+			<Option target="AlgoExpert_io"/>
+		</Unit>
+		<Unit filename="/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/BST/BSTNode.h">
+			<Option target="AlgoExpert_io"/>
+		</Unit>
+		<Unit filename="/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/BST/BSTTest/BSTTest.cpp">
+			<Option target="AlgoExpert_io"/>
+		</Unit>
+		<Unit filename="/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/BST/BSTTest/BSTTest.h">
+			<Option target="AlgoExpert_io"/>
+		</Unit>
 		<Unit filename="/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/LinkedList/LinkedListOperations/LinkListActions.cpp">
 			<Option target="AlgoExpert_io"/>
 		</Unit>

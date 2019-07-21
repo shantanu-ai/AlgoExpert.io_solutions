@@ -109,12 +109,54 @@ CMakeFiles/AlgoExpert_io.dir/LinkedList/LinkedListTest/LinkedListTest.cpp.s: cma
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/AlgoExpert_io.dir/LinkedList/LinkedListTest/LinkedListTest.cpp.s"
 	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/LinkedList/LinkedListTest/LinkedListTest.cpp -o CMakeFiles/AlgoExpert_io.dir/LinkedList/LinkedListTest/LinkedListTest.cpp.s
 
+CMakeFiles/AlgoExpert_io.dir/BST/BSTNode.cpp.o: CMakeFiles/AlgoExpert_io.dir/flags.make
+CMakeFiles/AlgoExpert_io.dir/BST/BSTNode.cpp.o: ../BST/BSTNode.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/AlgoExpert_io.dir/BST/BSTNode.cpp.o"
+	/Library/Developer/CommandLineTools/usr/bin/c++  $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -o CMakeFiles/AlgoExpert_io.dir/BST/BSTNode.cpp.o -c /Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/BST/BSTNode.cpp
+
+CMakeFiles/AlgoExpert_io.dir/BST/BSTNode.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/AlgoExpert_io.dir/BST/BSTNode.cpp.i"
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/BST/BSTNode.cpp > CMakeFiles/AlgoExpert_io.dir/BST/BSTNode.cpp.i
+
+CMakeFiles/AlgoExpert_io.dir/BST/BSTNode.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/AlgoExpert_io.dir/BST/BSTNode.cpp.s"
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/BST/BSTNode.cpp -o CMakeFiles/AlgoExpert_io.dir/BST/BSTNode.cpp.s
+
+CMakeFiles/AlgoExpert_io.dir/BST/BSTApi/BSTApi.cpp.o: CMakeFiles/AlgoExpert_io.dir/flags.make
+CMakeFiles/AlgoExpert_io.dir/BST/BSTApi/BSTApi.cpp.o: ../BST/BSTApi/BSTApi.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/AlgoExpert_io.dir/BST/BSTApi/BSTApi.cpp.o"
+	/Library/Developer/CommandLineTools/usr/bin/c++  $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -o CMakeFiles/AlgoExpert_io.dir/BST/BSTApi/BSTApi.cpp.o -c /Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/BST/BSTApi/BSTApi.cpp
+
+CMakeFiles/AlgoExpert_io.dir/BST/BSTApi/BSTApi.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/AlgoExpert_io.dir/BST/BSTApi/BSTApi.cpp.i"
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/BST/BSTApi/BSTApi.cpp > CMakeFiles/AlgoExpert_io.dir/BST/BSTApi/BSTApi.cpp.i
+
+CMakeFiles/AlgoExpert_io.dir/BST/BSTApi/BSTApi.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/AlgoExpert_io.dir/BST/BSTApi/BSTApi.cpp.s"
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/BST/BSTApi/BSTApi.cpp -o CMakeFiles/AlgoExpert_io.dir/BST/BSTApi/BSTApi.cpp.s
+
+CMakeFiles/AlgoExpert_io.dir/BST/BSTTest/BSTTest.cpp.o: CMakeFiles/AlgoExpert_io.dir/flags.make
+CMakeFiles/AlgoExpert_io.dir/BST/BSTTest/BSTTest.cpp.o: ../BST/BSTTest/BSTTest.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/AlgoExpert_io.dir/BST/BSTTest/BSTTest.cpp.o"
+	/Library/Developer/CommandLineTools/usr/bin/c++  $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -o CMakeFiles/AlgoExpert_io.dir/BST/BSTTest/BSTTest.cpp.o -c /Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/BST/BSTTest/BSTTest.cpp
+
+CMakeFiles/AlgoExpert_io.dir/BST/BSTTest/BSTTest.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/AlgoExpert_io.dir/BST/BSTTest/BSTTest.cpp.i"
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/BST/BSTTest/BSTTest.cpp > CMakeFiles/AlgoExpert_io.dir/BST/BSTTest/BSTTest.cpp.i
+
+CMakeFiles/AlgoExpert_io.dir/BST/BSTTest/BSTTest.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/AlgoExpert_io.dir/BST/BSTTest/BSTTest.cpp.s"
+	/Library/Developer/CommandLineTools/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/BST/BSTTest/BSTTest.cpp -o CMakeFiles/AlgoExpert_io.dir/BST/BSTTest/BSTTest.cpp.s
+
 # Object files for target AlgoExpert_io
 AlgoExpert_io_OBJECTS = \
 "CMakeFiles/AlgoExpert_io.dir/main.cpp.o" \
 "CMakeFiles/AlgoExpert_io.dir/LinkedList/Node.cpp.o" \
 "CMakeFiles/AlgoExpert_io.dir/LinkedList/LinkedListOperations/LinkListActions.cpp.o" \
-"CMakeFiles/AlgoExpert_io.dir/LinkedList/LinkedListTest/LinkedListTest.cpp.o"
+"CMakeFiles/AlgoExpert_io.dir/LinkedList/LinkedListTest/LinkedListTest.cpp.o" \
+"CMakeFiles/AlgoExpert_io.dir/BST/BSTNode.cpp.o" \
+"CMakeFiles/AlgoExpert_io.dir/BST/BSTApi/BSTApi.cpp.o" \
+"CMakeFiles/AlgoExpert_io.dir/BST/BSTTest/BSTTest.cpp.o"
 
 # External object files for target AlgoExpert_io
 AlgoExpert_io_EXTERNAL_OBJECTS =
@@ -123,9 +165,12 @@ AlgoExpert_io: CMakeFiles/AlgoExpert_io.dir/main.cpp.o
 AlgoExpert_io: CMakeFiles/AlgoExpert_io.dir/LinkedList/Node.cpp.o
 AlgoExpert_io: CMakeFiles/AlgoExpert_io.dir/LinkedList/LinkedListOperations/LinkListActions.cpp.o
 AlgoExpert_io: CMakeFiles/AlgoExpert_io.dir/LinkedList/LinkedListTest/LinkedListTest.cpp.o
+AlgoExpert_io: CMakeFiles/AlgoExpert_io.dir/BST/BSTNode.cpp.o
+AlgoExpert_io: CMakeFiles/AlgoExpert_io.dir/BST/BSTApi/BSTApi.cpp.o
+AlgoExpert_io: CMakeFiles/AlgoExpert_io.dir/BST/BSTTest/BSTTest.cpp.o
 AlgoExpert_io: CMakeFiles/AlgoExpert_io.dir/build.make
 AlgoExpert_io: CMakeFiles/AlgoExpert_io.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Linking CXX executable AlgoExpert_io"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Linking CXX executable AlgoExpert_io"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/AlgoExpert_io.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

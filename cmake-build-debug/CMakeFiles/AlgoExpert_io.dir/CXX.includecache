@@ -6,27 +6,27 @@
 
 #IncludeRegexTransform: 
 
-/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/LinkedList/LinkedListOperations/LinkListActions.h
-../Node.h
-/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/LinkedList/Node.h
-
-/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/LinkedList/LinkedListTest/LinkedListTest.cpp
-stddef.h
+/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/BST/BSTApi/BSTApi.h
+../BSTNode.h
+/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/BST/BSTNode.h
+list
 -
+
+/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/BST/BSTNode.h
+
+/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/BST/BSTTest/BSTTest.cpp
 iostream
 -
-LinkedListTest.h
-/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/LinkedList/LinkedListTest/LinkedListTest.h
-../Node.h
-/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/LinkedList/Node.h
-../LinkedListOperations/LinkListActions.h
-/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/LinkedList/LinkedListOperations/LinkListActions.h
+stddef.h
+-
+list
+-
+BSTTest.h
+/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/BST/BSTTest/BSTTest.h
+../BSTApi/BSTApi.h
+/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/BST/BSTApi/BSTApi.h
+../BSTNode.h
+/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/BST/BSTNode.h
 
-/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/LinkedList/LinkedListTest/LinkedListTest.h
-../Node.h
-/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/LinkedList/Node.h
-../LinkedListOperations/LinkListActions.h
-/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/LinkedList/LinkedListOperations/LinkListActions.h
-
-/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/LinkedList/Node.h
+/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/BST/BSTTest/BSTTest.h
 

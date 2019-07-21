@@ -6,7 +6,6 @@
 #include <stddef.h>
 #include <iostream>
 
-// using namespace std;
 
 template<typename T>
 LinkListActions<T>::LinkListActions() {
