@@ -6,27 +6,23 @@
 
 #IncludeRegexTransform: 
 
-/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/BST/BSTApi/BSTApi.h
-../BSTNode.h
-/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/BST/BSTNode.h
-list
--
-
-/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/BST/BSTNode.h
-
-/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/BST/BSTTest/BSTTest.cpp
+/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/BST/BSTApi/BSTApi.cpp
 iostream
 -
 stddef.h
 -
-list
+string
 -
-BSTTest.h
-/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/BST/BSTTest/BSTTest.h
-../BSTApi/BSTApi.h
+BSTApi.h
+/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/BST/BSTApi/BSTApi.h
+
 /Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/BST/BSTApi/BSTApi.h
 ../BSTNode.h
 /Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/BST/BSTNode.h
+list
+-
+string
+-
 
-/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/BST/BSTTest/BSTTest.h
+/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/BST/BSTNode.h
 
