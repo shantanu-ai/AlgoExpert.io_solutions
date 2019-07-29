@@ -13,9 +13,6 @@
   <component name="ChangeListManager">
     <list default="true" id="1ff198d8-a95b-4d29-bd10-a23441dcb2f3" name="Default Changelist" comment="">
       <change beforePath="$PROJECT_DIR$/BST/BSTApi/BSTApi.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/BST/BSTApi/BSTApi.cpp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/BST/BSTApi/BSTApi.h" beforeDir="false" afterPath="$PROJECT_DIR$/BST/BSTApi/BSTApi.h" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/BST/BSTNode.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/BST/BSTNode.cpp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/BST/BSTNode.h" beforeDir="false" afterPath="$PROJECT_DIR$/BST/BSTNode.h" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/BST/BSTTest/BSTTest.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/BST/BSTTest/BSTTest.cpp" afterDir="false" />
     </list>
     <ignored path="$PROJECT_DIR$/cmake-build-debug/" />
@@ -31,11 +28,11 @@
   <component name="ExecutionTargetManager" SELECTED_TARGET="CMakeBuildProfile:Debug" />
   <component name="FileEditorManager">
     <leaf SIDE_TABS_SIZE_LIMIT_KEY="300">
-      <file pinned="false" current-in-tab="true">
+      <file pinned="false" current-in-tab="false">
         <entry file="file://$PROJECT_DIR$/BST/BSTTest/BSTTest.cpp">
           <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="367">
-              <caret line="22" column="31" selection-start-line="22" selection-start-column="31" selection-end-line="22" selection-end-column="31" />
+            <state relative-caret-position="272">
+              <caret line="17" column="4" selection-start-line="17" selection-start-column="4" selection-end-line="17" selection-end-column="4" />
               <folding>
                 <element signature="e#51#70#0" expanded="true" />
               </folding>
@@ -55,11 +52,11 @@
           </provider>
         </entry>
       </file>
-      <file pinned="false" current-in-tab="false">
+      <file pinned="false" current-in-tab="true">
         <entry file="file://$PROJECT_DIR$/BST/BSTApi/BSTApi.cpp">
           <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="412">
-              <caret line="221" column="42" lean-forward="true" selection-start-line="221" selection-start-column="42" selection-end-line="221" selection-end-column="42" />
+            <state relative-caret-position="3104">
+              <caret line="238" column="9" lean-forward="true" selection-start-line="238" selection-start-column="9" selection-end-line="238" selection-end-column="9" />
               <folding>
                 <element signature="e#51#70#0" expanded="true" />
               </folding>
@@ -208,23 +205,22 @@
       <workItem from="1562970322705" duration="2000" />
       <workItem from="1563176471555" duration="1013000" />
       <workItem from="1563178476343" duration="17110000" />
-      <workItem from="1563905452395" duration="31730000" />
+      <workItem from="1563905452395" duration="32946000" />
     </task>
     <servers />
   </component>
   <component name="TimeTrackingManager">
-    <option name="totallyTimeSpent" value="62481000" />
+    <option name="totallyTimeSpent" value="63697000" />
   </component>
   <component name="ToolWindowManager">
     <frame x="0" y="0" width="1440" height="900" extended-state="6" />
-    <editor active="true" />
     <layout>
       <window_info content_ui="combo" id="Project" order="0" weight="0.1602289" />
       <window_info id="Structure" order="1" side_tool="true" weight="0.25" />
       <window_info id="Favorites" order="2" side_tool="true" />
       <window_info anchor="bottom" id="Message" order="0" />
       <window_info anchor="bottom" id="Find" order="1" />
-      <window_info active="true" anchor="bottom" x="1929" y="23" width="1441" height="1057" id="Run" order="2" type="FLOATING" visible="true" weight="0.32891566" />
+      <window_info active="true" anchor="bottom" x="1924" y="32" width="1441" height="954" id="Run" order="2" type="FLOATING" visible="true" weight="0.32891566" />
       <window_info anchor="bottom" x="1440" y="23" width="1425" height="706" id="Debug" order="3" type="FLOATING" visible="true" weight="0.4" />
       <window_info anchor="bottom" id="Cvs" order="4" weight="0.25" />
       <window_info anchor="bottom" id="Inspection" order="5" weight="0.4" />
@@ -416,16 +412,6 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/BST/BSTApi/BSTApi.cpp">
-      <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="412">
-          <caret line="221" column="42" lean-forward="true" selection-start-line="221" selection-start-column="42" selection-end-line="221" selection-end-column="42" />
-          <folding>
-            <element signature="e#51#70#0" expanded="true" />
-          </folding>
-        </state>
-      </provider>
-    </entry>
     <entry file="file://$PROJECT_DIR$/main.cpp">
       <provider selected="true" editor-type-id="text-editor">
         <state relative-caret-position="304">
@@ -438,8 +424,18 @@
     </entry>
     <entry file="file://$PROJECT_DIR$/BST/BSTTest/BSTTest.cpp">
       <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="367">
-          <caret line="22" column="31" selection-start-line="22" selection-start-column="31" selection-end-line="22" selection-end-column="31" />
+        <state relative-caret-position="272">
+          <caret line="17" column="4" selection-start-line="17" selection-start-column="4" selection-end-line="17" selection-end-column="4" />
+          <folding>
+            <element signature="e#51#70#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/BST/BSTApi/BSTApi.cpp">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="3104">
+          <caret line="238" column="9" lean-forward="true" selection-start-line="238" selection-start-column="9" selection-end-line="238" selection-end-column="9" />
           <folding>
             <element signature="e#51#70#0" expanded="true" />
           </folding>

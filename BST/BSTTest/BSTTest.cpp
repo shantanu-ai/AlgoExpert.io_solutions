@@ -14,13 +14,13 @@ using namespace std;
 void BSTTest::testBST() {
     BSTApi *bst = new BSTApi();
 
-    //int keys[] = {10, 20, 16, 18, 19, 30, 5, 8, 9, 6, 7, 3, 35, 27, 2,
-    //              1, 41, 51, 47, 45, 61, 58, 71, 81, 91};
+    int keys[] = {10, 20, 16, 18, 19, 30, 5, 8, 9, 6, 7, 3, 35, 27, 2,
+                  1, 41, 51, 47, 45, 61, 58, 71, 81, 91};
     // int keys[] = {10, 20, 15};
     // int keys[] = {10, 8, 9, 1, 15, 12, 13};
     //int keys[] = {12, 5, 15, 13, 17, 3, 7, 1, 6, 16};
     // int keys[] = {10};
-    int keys[] = {9, 10, 20, 15};
+    // int keys[] = {9, 10, 20, 15, 30};
     for (int key: keys) {
         bst->addNode(key);
     }

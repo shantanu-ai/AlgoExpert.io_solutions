@@ -212,26 +212,30 @@ void BSTApi::doDeleteKey(BSTNode *parent, BSTNode *node, int key) {
 
             // 1 left child
         else if (node->left && !node->right) {
-            // data = node->left->getValueAtNode();
-            //doDeleteKey(node, node->left, node->left->getValueAtNode());
+            if(node == root){
+                node = node->left;
+                root = node;
+                return;
+            }
             if (parent->right == node)
                 parent->right = node->left;
             else if (parent->left == node)
                 parent->left = node->left;
             freeNode(node);
-            // node->setValueAtNode(data);
         }
 
             // 1 right child
         else if (node->right && !node->left) {
-            //data = node->right->getValueAtNode();
-            //doDeleteKey(node, node->right, node->right->getValueAtNode());
+            if(node == root){
+                node = node->right;
+                root = node;
+                return;
+            }
             if (parent->right == node)
                 parent->right = node->right;
             else if (parent->left == node)
                 parent->left = node->right;
             freeNode(node);
-            //node->setValueAtNode(data);
         }
 
             // 2 children
