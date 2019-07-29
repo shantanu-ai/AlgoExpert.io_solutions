@@ -23,6 +23,8 @@ public:
 
     void deleteNode(int key);
 
+    void deleteKey(int key);
+
     list<int> inOrderTraversal();
 
     BSTNode* findNode(int key);
@@ -47,7 +49,9 @@ private:
 
     void deleteNodeWithTwoChildren(BSTNode* parent, BSTNode* node);
 
-    void freeNode(BSTNode* node);
+    void doDeleteKey(BSTNode* parent, BSTNode* node, int key);
+
+    void freeNode(BSTNode*& node);
 
     BSTNode* findMinChildNode(BSTNode* node);
 

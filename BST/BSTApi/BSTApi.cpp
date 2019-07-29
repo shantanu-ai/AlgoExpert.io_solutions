@@ -109,7 +109,7 @@ void BSTApi::deleteNode(int key) {
 }
 
 void BSTApi::deleteNodeWithNoChild(BSTNode *parent, BSTNode *node) {
-    if(node == parent){
+    if (node == parent) {
         root = NULL;
         return;
     }
@@ -149,7 +149,7 @@ void BSTApi::deleteNodeWithTwoChildren(BSTNode *parent, BSTNode *node) {
     }
 
     // set the parent of the node to delete
-    if(parent == node){
+    if (parent == node) {
         // delete root
         root = min_right_child;
     } else {
@@ -165,10 +165,11 @@ BSTNode *BSTApi::getRoot() {
     return root;
 }
 
-void BSTApi::freeNode(BSTNode *node) {
+void BSTApi::freeNode(BSTNode *&node) {
     node->left = NULL;
     node->right = NULL;
     delete node;
+    node = NULL;
 }
 
 BSTNode *BSTApi::findMinChildNode(BSTNode *node) {
@@ -184,6 +185,61 @@ void BSTApi::setRoot(BSTNode *node) {
         root = node->left;
     } else if (node->right) {
         root = node->right;
+    }
+}
+
+void BSTApi::deleteKey(int key) {
+    doDeleteKey(root, root, key);
+}
+
+void BSTApi::doDeleteKey(BSTNode *parent, BSTNode *node, int key) {
+    if (key > node->getValueAtNode()) {
+        doDeleteKey(node, node->right, key);
+    } else if (key < node->getValueAtNode()) {
+        doDeleteKey(node, node->left, key);
+    } else if (key == node->getValueAtNode()) {
+        int data;
+        // 0 child
+        if (!node->right && !node->left) {
+            if (node == root) {
+                root = NULL;
+                return;
+            }
+            (parent->left == node) ? (parent->left = NULL) : (parent->right = NULL);
+            freeNode(node);
+            return;
+        }
+
+            // 1 left child
+        else if (node->left && !node->right) {
+            // data = node->left->getValueAtNode();
+            //doDeleteKey(node, node->left, node->left->getValueAtNode());
+            if (parent->right == node)
+                parent->right = node->left;
+            else if (parent->left == node)
+                parent->left = node->left;
+            freeNode(node);
+            // node->setValueAtNode(data);
+        }
+
+            // 1 right child
+        else if (node->right && !node->left) {
+            //data = node->right->getValueAtNode();
+            //doDeleteKey(node, node->right, node->right->getValueAtNode());
+            if (parent->right == node)
+                parent->right = node->right;
+            else if (parent->left == node)
+                parent->left = node->right;
+            freeNode(node);
+            //node->setValueAtNode(data);
+        }
+
+            // 2 children
+        else if (node->right && node->left) {
+            data = findMinChildNode(node->right)->getValueAtNode();
+            doDeleteKey(node, node->right, data);
+            node->setValueAtNode(data);
+        }
     }
 }
 

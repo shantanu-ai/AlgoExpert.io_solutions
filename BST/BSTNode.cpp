@@ -14,3 +14,7 @@ BSTNode::BSTNode(int _value) {
 int BSTNode::getValueAtNode() {
     return value;
 }
+
+void BSTNode::setValueAtNode(int _value) {
+    value = _value;
+}

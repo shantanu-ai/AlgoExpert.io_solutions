@@ -12,6 +12,7 @@ public:
     BSTNode *left;
     BSTNode *right;
     int getValueAtNode();
+    void setValueAtNode(int _value);
 private:
     int value;
 };
