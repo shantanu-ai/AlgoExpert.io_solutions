@@ -193,7 +193,11 @@ void BSTApi::deleteKey(int key) {
 }
 
 void BSTApi::doDeleteKey(BSTNode *parent, BSTNode *node, int key) {
-    if (key > node->getValueAtNode()) {
+    // for key not found
+    if (node == NULL) {
+        cout << endl << "Key not found." << endl;
+        return;
+    } else if (key > node->getValueAtNode()) {
         doDeleteKey(node, node->right, key);
     } else if (key < node->getValueAtNode()) {
         doDeleteKey(node, node->left, key);
@@ -212,7 +216,7 @@ void BSTApi::doDeleteKey(BSTNode *parent, BSTNode *node, int key) {
 
             // 1 left child
         else if (node->left && !node->right) {
-            if(node == root){
+            if (node == root) {
                 node = node->left;
                 root = node;
                 return;
@@ -226,7 +230,7 @@ void BSTApi::doDeleteKey(BSTNode *parent, BSTNode *node, int key) {
 
             // 1 right child
         else if (node->right && !node->left) {
-            if(node == root){
+            if (node == root) {
                 node = node->right;
                 root = node;
                 return;

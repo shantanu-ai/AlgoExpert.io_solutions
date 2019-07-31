@@ -12,8 +12,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="1ff198d8-a95b-4d29-bd10-a23441dcb2f3" name="Default Changelist" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/BST/BSTApi/BSTApi.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/BST/BSTApi/BSTApi.cpp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/BST/BSTTest/BSTTest.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/BST/BSTTest/BSTTest.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/cmake-build-debug/AlgoExpert_io" beforeDir="false" afterPath="$PROJECT_DIR$/cmake-build-debug/AlgoExpert_io" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/cmake-build-debug/CMakeFiles/AlgoExpert_io.dir/BST/BSTApi/BSTApi.cpp.o" beforeDir="false" afterPath="$PROJECT_DIR$/cmake-build-debug/CMakeFiles/AlgoExpert_io.dir/BST/BSTApi/BSTApi.cpp.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/cmake-build-debug/CMakeFiles/AlgoExpert_io.dir/CXX.includecache" beforeDir="false" afterPath="$PROJECT_DIR$/cmake-build-debug/CMakeFiles/AlgoExpert_io.dir/CXX.includecache" afterDir="false" />
     </list>
     <ignored path="$PROJECT_DIR$/cmake-build-debug/" />
     <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
@@ -31,8 +34,8 @@
       <file pinned="false" current-in-tab="false">
         <entry file="file://$PROJECT_DIR$/BST/BSTTest/BSTTest.cpp">
           <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="272">
-              <caret line="17" column="4" selection-start-line="17" selection-start-column="4" selection-end-line="17" selection-end-column="4" />
+            <state relative-caret-position="1748">
+              <caret line="92" column="41" selection-start-line="92" selection-start-column="25" selection-end-line="92" selection-end-column="41" />
               <folding>
                 <element signature="e#51#70#0" expanded="true" />
               </folding>
@@ -55,8 +58,8 @@
       <file pinned="false" current-in-tab="true">
         <entry file="file://$PROJECT_DIR$/BST/BSTApi/BSTApi.cpp">
           <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="3104">
-              <caret line="238" column="9" lean-forward="true" selection-start-line="238" selection-start-column="9" selection-end-line="238" selection-end-column="9" />
+            <state relative-caret-position="19">
+              <caret line="197" column="48" selection-start-line="197" selection-start-column="48" selection-end-line="197" selection-end-column="48" />
               <folding>
                 <element signature="e#51#70#0" expanded="true" />
               </folding>
@@ -68,7 +71,7 @@
         <entry file="file://$PROJECT_DIR$/BST/BSTNode.h">
           <provider selected="true" editor-type-id="text-editor">
             <state relative-caret-position="266">
-              <caret line="14" column="15" lean-forward="true" selection-start-line="14" selection-start-column="15" selection-end-line="14" selection-end-column="15" />
+              <caret line="14" column="15" selection-start-line="14" selection-start-column="15" selection-end-line="14" selection-end-column="15" />
             </state>
           </provider>
         </entry>
@@ -76,7 +79,7 @@
       <file pinned="false" current-in-tab="false">
         <entry file="file://$PROJECT_DIR$/BST/BSTApi/BSTApi.h">
           <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="642">
+            <state relative-caret-position="1045">
               <caret line="55" column="29" selection-start-line="55" selection-start-column="13" selection-end-line="55" selection-end-column="29" />
               <folding>
                 <element signature="e#114#137#0" expanded="true" />
@@ -102,13 +105,13 @@
         <option value="$PROJECT_DIR$/BST/BSTApi/BSTApi.h" />
         <option value="$PROJECT_DIR$/BST/BSTNode.h" />
         <option value="$PROJECT_DIR$/BST/BSTNode.cpp" />
-        <option value="$PROJECT_DIR$/BST/BSTApi/BSTApi.cpp" />
         <option value="$PROJECT_DIR$/BST/BSTTest/BSTTest.cpp" />
+        <option value="$PROJECT_DIR$/BST/BSTApi/BSTApi.cpp" />
       </list>
     </option>
   </component>
   <component name="OCFindUsagesOptions" text="true" ivars="false" properties="true" derivedClasses="false" />
-  <component name="ProjectFrameBounds" extendedState="6" fullScreen="true">
+  <component name="ProjectFrameBounds" extendedState="6">
     <option name="width" value="1440" />
     <option name="height" value="900" />
   </component>
@@ -205,28 +208,30 @@
       <workItem from="1562970322705" duration="2000" />
       <workItem from="1563176471555" duration="1013000" />
       <workItem from="1563178476343" duration="17110000" />
-      <workItem from="1563905452395" duration="32946000" />
+      <workItem from="1563905452395" duration="34074000" />
+      <workItem from="1564547639408" duration="402000" />
     </task>
     <servers />
   </component>
   <component name="TimeTrackingManager">
-    <option name="totallyTimeSpent" value="63697000" />
+    <option name="totallyTimeSpent" value="65227000" />
   </component>
   <component name="ToolWindowManager">
-    <frame x="0" y="0" width="1440" height="900" extended-state="6" />
+    <frame x="0" y="23" width="1440" height="822" extended-state="6" />
+    <editor active="true" />
     <layout>
       <window_info content_ui="combo" id="Project" order="0" weight="0.1602289" />
       <window_info id="Structure" order="1" side_tool="true" weight="0.25" />
       <window_info id="Favorites" order="2" side_tool="true" />
       <window_info anchor="bottom" id="Message" order="0" />
       <window_info anchor="bottom" id="Find" order="1" />
-      <window_info active="true" anchor="bottom" x="1924" y="32" width="1441" height="954" id="Run" order="2" type="FLOATING" visible="true" weight="0.32891566" />
-      <window_info anchor="bottom" x="1440" y="23" width="1425" height="706" id="Debug" order="3" type="FLOATING" visible="true" weight="0.4" />
+      <window_info active="true" anchor="bottom" x="314" y="23" width="1124" height="822" id="Run" order="2" type="FLOATING" visible="true" weight="0.32891566" />
+      <window_info anchor="bottom" x="1" y="23" width="1126" height="744" id="Debug" order="3" type="FLOATING" visible="true" weight="0.4" />
       <window_info anchor="bottom" id="Cvs" order="4" weight="0.25" />
       <window_info anchor="bottom" id="Inspection" order="5" weight="0.4" />
       <window_info anchor="bottom" id="TODO" order="6" />
       <window_info anchor="bottom" id="Database Changes" order="7" />
-      <window_info anchor="bottom" x="1449" y="768" width="1911" height="256" id="Messages" order="8" type="FLOATING" visible="true" weight="0.32891566" />
+      <window_info anchor="bottom" x="0" y="588" width="1440" height="256" id="Messages" order="8" type="FLOATING" visible="true" weight="0.32891566" />
       <window_info anchor="bottom" id="Terminal" order="9" />
       <window_info anchor="bottom" id="Event Log" order="10" side_tool="true" weight="0.32891566" />
       <window_info anchor="bottom" id="Version Control" order="11" />
@@ -285,12 +290,12 @@
         </line-breakpoint>
         <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
           <url>file://$PROJECT_DIR$/BST/BSTApi/BSTApi.cpp</url>
-          <line>195</line>
+          <line>199</line>
           <option name="timeStamp" value="34" />
         </line-breakpoint>
         <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
           <url>file://$PROJECT_DIR$/BST/BSTApi/BSTApi.cpp</url>
-          <line>200</line>
+          <line>204</line>
           <option name="timeStamp" value="36" />
         </line-breakpoint>
       </breakpoints>
@@ -395,19 +400,12 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/BST/BSTNode.h">
+    <entry file="file://$PROJECT_DIR$/BST/BSTTest/BSTTest.cpp">
       <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="266">
-          <caret line="14" column="15" lean-forward="true" selection-start-line="14" selection-start-column="15" selection-end-line="14" selection-end-column="15" />
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/BST/BSTApi/BSTApi.h">
-      <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="642">
-          <caret line="55" column="29" selection-start-line="55" selection-start-column="13" selection-end-line="55" selection-end-column="29" />
+        <state relative-caret-position="1748">
+          <caret line="92" column="41" selection-start-line="92" selection-start-column="25" selection-end-line="92" selection-end-column="41" />
           <folding>
-            <element signature="e#114#137#0" expanded="true" />
+            <element signature="e#51#70#0" expanded="true" />
           </folding>
         </state>
       </provider>
@@ -422,20 +420,27 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/BST/BSTTest/BSTTest.cpp">
+    <entry file="file://$PROJECT_DIR$/BST/BSTNode.h">
       <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="272">
-          <caret line="17" column="4" selection-start-line="17" selection-start-column="4" selection-end-line="17" selection-end-column="4" />
+        <state relative-caret-position="266">
+          <caret line="14" column="15" selection-start-line="14" selection-start-column="15" selection-end-line="14" selection-end-column="15" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/BST/BSTApi/BSTApi.h">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="1045">
+          <caret line="55" column="29" selection-start-line="55" selection-start-column="13" selection-end-line="55" selection-end-column="29" />
           <folding>
-            <element signature="e#51#70#0" expanded="true" />
+            <element signature="e#114#137#0" expanded="true" />
           </folding>
         </state>
       </provider>
     </entry>
     <entry file="file://$PROJECT_DIR$/BST/BSTApi/BSTApi.cpp">
       <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="3104">
-          <caret line="238" column="9" lean-forward="true" selection-start-line="238" selection-start-column="9" selection-end-line="238" selection-end-column="9" />
+        <state relative-caret-position="19">
+          <caret line="197" column="48" selection-start-line="197" selection-start-column="48" selection-end-line="197" selection-end-column="48" />
           <folding>
             <element signature="e#51#70#0" expanded="true" />
           </folding>
