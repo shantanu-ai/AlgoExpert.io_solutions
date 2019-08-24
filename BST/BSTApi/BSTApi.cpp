@@ -4,7 +4,10 @@
 
 #include <iostream>
 #include <stddef.h>
+#include <tgmath.h>
 #include <string>
+#include <stack>
+#include <queue>
 #include "BSTApi.h"
 
 BSTApi::BSTApi() {
@@ -43,6 +46,26 @@ list<int> BSTApi::inOrderTraversal() {
     list<int> list_keys;
     doInOrderTraversal(root, list_keys);
     return list_keys;
+}
+
+void BSTApi::inOrderTraversalRecursion() {
+    BSTNode *parent = root;
+    stack<BSTNode *> stack_ptr;
+
+    while (true) {
+        if (parent) {
+            stack_ptr.push(parent);
+            parent = parent->left;
+        } else if (stack_ptr.empty()) {
+            break;
+        } else {
+            parent = stack_ptr.top();
+            stack_ptr.pop();
+            cout << parent->getValueAtNode() << "  ";
+            parent = parent->right;
+        }
+
+    }
 }
 
 void BSTApi::doInOrderTraversal(BSTNode *node, list<int> &list_keys) {
@@ -249,6 +272,62 @@ void BSTApi::doDeleteKey(BSTNode *parent, BSTNode *node, int key) {
             node->setValueAtNode(data);
         }
     }
+}
+
+void BSTApi::levelOrderTraversal() {
+    BSTNode *parent = root;
+    queue<BSTNode *> queue_ptr;
+    queue_ptr.push(root);
+    while (true) {
+        if (!queue_ptr.empty()) {
+            root = queue_ptr.front();
+            queue_ptr.pop();
+            cout << root->getValueAtNode() << "  ";
+            if (root->left)
+                queue_ptr.push(root->left);
+            if (root->right)
+                queue_ptr.push(root->right);
+        } else {
+            break;
+        }
+    }
+}
+
+int BSTApi::findClosestValueToTarget(double target) {
+    long double closest = LONG_MAX;
+    BSTNode *cur = root;
+    while (cur) {
+        long double closest_diff = closest - target;
+        long double cur_diff = cur->getValueAtNode() - target;
+        cur_diff = fabsl(cur_diff);
+        closest_diff = fabsl(closest_diff);
+        if (cur_diff < closest_diff)
+            closest = cur->getValueAtNode();
+
+        if (target > cur->getValueAtNode())
+            cur = cur->right;
+        else
+            cur = cur->left;
+    }
+    return closest;
+}
+
+bool BSTApi::doIsValidBST(BSTNode *parent, long low_bound, long upp_bound) {
+    if(!parent){
+        return true;
+    }
+
+    if(parent->getValueAtNode() < low_bound || parent->getValueAtNode() >= upp_bound){
+        return false;
+    }
+    return doIsValidBST(parent->left, low_bound, parent->getValueAtNode())
+        && doIsValidBST(parent->right, parent->getValueAtNode(), upp_bound);
+}
+
+bool BSTApi::isValidBST(BSTNode *root) {
+    long low_bound = LONG_MIN;
+    long upp_bound = LONG_MAX;
+    return doIsValidBST(root, low_bound, upp_bound);
 }
 
 

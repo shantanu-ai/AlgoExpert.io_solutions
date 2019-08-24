@@ -123,6 +123,33 @@ AlgoExpert_io/fast:
 	$(MAKE) -f CMakeFiles/AlgoExpert_io.dir/build.make CMakeFiles/AlgoExpert_io.dir/build
 .PHONY : AlgoExpert_io/fast
 
+Array/ArrayProblems.o: Array/ArrayProblems.cpp.o
+
+.PHONY : Array/ArrayProblems.o
+
+# target to build an object file
+Array/ArrayProblems.cpp.o:
+	$(MAKE) -f CMakeFiles/AlgoExpert_io.dir/build.make CMakeFiles/AlgoExpert_io.dir/Array/ArrayProblems.cpp.o
+.PHONY : Array/ArrayProblems.cpp.o
+
+Array/ArrayProblems.i: Array/ArrayProblems.cpp.i
+
+.PHONY : Array/ArrayProblems.i
+
+# target to preprocess a source file
+Array/ArrayProblems.cpp.i:
+	$(MAKE) -f CMakeFiles/AlgoExpert_io.dir/build.make CMakeFiles/AlgoExpert_io.dir/Array/ArrayProblems.cpp.i
+.PHONY : Array/ArrayProblems.cpp.i
+
+Array/ArrayProblems.s: Array/ArrayProblems.cpp.s
+
+.PHONY : Array/ArrayProblems.s
+
+# target to generate assembly for a file
+Array/ArrayProblems.cpp.s:
+	$(MAKE) -f CMakeFiles/AlgoExpert_io.dir/build.make CMakeFiles/AlgoExpert_io.dir/Array/ArrayProblems.cpp.s
+.PHONY : Array/ArrayProblems.cpp.s
+
 BST/BSTApi/BSTApi.o: BST/BSTApi/BSTApi.cpp.o
 
 .PHONY : BST/BSTApi/BSTApi.o
@@ -321,6 +348,9 @@ help:
 	@echo "... rebuild_cache"
 	@echo "... edit_cache"
 	@echo "... AlgoExpert_io"
+	@echo "... Array/ArrayProblems.o"
+	@echo "... Array/ArrayProblems.i"
+	@echo "... Array/ArrayProblems.s"
 	@echo "... BST/BSTApi/BSTApi.o"
 	@echo "... BST/BSTApi/BSTApi.i"
 	@echo "... BST/BSTApi/BSTApi.s"

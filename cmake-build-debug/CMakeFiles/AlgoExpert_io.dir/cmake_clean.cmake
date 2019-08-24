@@ -6,6 +6,7 @@ file(REMOVE_RECURSE
   "CMakeFiles/AlgoExpert_io.dir/BST/BSTNode.cpp.o"
   "CMakeFiles/AlgoExpert_io.dir/BST/BSTApi/BSTApi.cpp.o"
   "CMakeFiles/AlgoExpert_io.dir/BST/BSTTest/BSTTest.cpp.o"
+  "CMakeFiles/AlgoExpert_io.dir/Array/ArrayProblems.cpp.o"
   "AlgoExpert_io.pdb"
   "AlgoExpert_io"
 )

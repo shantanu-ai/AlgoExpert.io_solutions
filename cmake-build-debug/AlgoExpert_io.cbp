@@ -78,6 +78,12 @@
 				</MakeCommands>
 			</Target>
 		</Build>
+		<Unit filename="/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/Array/ArrayProblems.cpp">
+			<Option target="AlgoExpert_io"/>
+		</Unit>
+		<Unit filename="/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/Array/ArrayProblems.h">
+			<Option target="AlgoExpert_io"/>
+		</Unit>
 		<Unit filename="/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/BST/BSTApi/BSTApi.cpp">
 			<Option target="AlgoExpert_io"/>
 		</Unit>

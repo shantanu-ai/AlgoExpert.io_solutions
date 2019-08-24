@@ -27,11 +27,19 @@ public:
 
     list<int> inOrderTraversal();
 
+    void inOrderTraversalRecursion();
+
+    void levelOrderTraversal();
+
     BSTNode* findNode(int key);
 
     BSTNode* findParent(int key);
 
     BSTNode* getRoot();
+
+    int findClosestValueToTarget(double target);
+
+    bool isValidBST(BSTNode* root);
 
 
 private:
@@ -56,6 +64,8 @@ private:
     BSTNode* findMinChildNode(BSTNode* node);
 
     void setRoot(BSTNode* node);
+
+    bool doIsValidBST(BSTNode* parent, long low_bound, long upp_bound);
 };
 
 
