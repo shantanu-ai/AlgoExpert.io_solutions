@@ -1,3 +1,3 @@
-/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/cmake-build-debug/CMakeFiles/rebuild_cache.dir
-/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/cmake-build-debug/CMakeFiles/edit_cache.dir
-/Users/shantanughosh/Documents/GitHub/AlgoExpert.io_solutions/cmake-build-debug/CMakeFiles/AlgoExpert_io.dir
+/Users/shantanughosh/Shantanu Ghosh/Data structure c++/AlgoExpert.io_solutions/cmake-build-debug/CMakeFiles/rebuild_cache.dir
+/Users/shantanughosh/Shantanu Ghosh/Data structure c++/AlgoExpert.io_solutions/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/shantanughosh/Shantanu Ghosh/Data structure c++/AlgoExpert.io_solutions/cmake-build-debug/CMakeFiles/AlgoExpert_io.dir

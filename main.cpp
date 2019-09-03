@@ -9,6 +9,8 @@
 #include "BST/BSTTest/BSTTest.h"
 
 #include "Array/ArrayProblems.h"
+#include "Graph/GraphTest.h"
+
 
 using namespace std;
 int main() {
@@ -28,8 +30,10 @@ int main() {
 
     //vector<int> vect = arr->smallestDifference(
     //        {-1, 5, 10, 20, 28, 3}, {26, 134, 135, 15, 17});
-    vector<int> vect = arr->smallestDifference(
-            {-1, 5, 10, 20, 3}, {26, 134, 135, 15, 17});
+//    vector<int> vect = arr->smallestDifference(
+//            {-1, 5, 10, 20, 3}, {26, 134, 135, 15, 17});
 
+    GraphTest *test = new GraphTest();
+    test->testGraph();
     return 0;
 }
